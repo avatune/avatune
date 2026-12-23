@@ -6,6 +6,7 @@ import AvatuneAshleySeo
 import AvatuneAshleyy
 import AvatuneCyberpunk
 import AvatuneFatinVerse
+import AvatuneKykenchiki
 import AvatuneKyute
 import AvatuneMicah
 import AvatuneMiniavs
@@ -25,6 +26,7 @@ public let allThemes: [String: AvatuneTheme] = [
   "ashleyy": .ashleyy,
   "cyberpunk": .cyberpunk,
   "fatin-verse": .fatinVerse,
+  "kykenchiki": .kykenchiki,
   "kyute": .kyute,
   "micah": .micah,
   "miniavs": .miniavs,

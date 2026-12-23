@@ -1887,6 +1887,644 @@
       ]
     },
     {
+      "theme": "kykenchiki",
+      "category": "accessories",
+      "key": "hoop",
+      "fragments": [
+        {
+          "length": 351,
+          "hash": 1168469436
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "accessories",
+      "key": "jewel",
+      "fragments": [
+        {
+          "length": 677,
+          "hash": 760802768
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "accessories",
+      "key": "dot",
+      "fragments": [
+        {
+          "length": 251,
+          "hash": 1632124892
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "accessories",
+      "key": "earbud",
+      "fragments": [
+        {
+          "length": 306,
+          "hash": 400084802
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "head",
+      "key": "standard",
+      "fragments": [
+        {
+          "length": 2936,
+          "hash": 1554271686
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "body",
+      "key": "hoodie",
+      "fragments": [
+        {
+          "length": 6421,
+          "hash": 669631097
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "body",
+      "key": "chapan",
+      "fragments": [
+        {
+          "length": 5860,
+          "hash": 154269101
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "body",
+      "key": "chyptama",
+      "fragments": [
+        {
+          "length": 7373,
+          "hash": 902610633
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "body",
+      "key": "book",
+      "fragments": [
+        {
+          "length": 2396,
+          "hash": 368422537
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "body",
+      "key": "scarf",
+      "fragments": [
+        {
+          "length": 1865,
+          "hash": 65313054
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "body",
+      "key": "camera",
+      "fragments": [
+        {
+          "length": 1816,
+          "hash": 1191890181
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "body",
+      "key": "alaToo",
+      "fragments": [
+        {
+          "length": 1463,
+          "hash": 1692847873
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "body",
+      "key": "skiJacket",
+      "fragments": [
+        {
+          "length": 1872,
+          "hash": 784561666
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "body",
+      "key": "tumar",
+      "fragments": [
+        {
+          "length": 4510,
+          "hash": 443797649
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "body",
+      "key": "shyrdak",
+      "fragments": [
+        {
+          "length": 4203,
+          "hash": 784463347
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "body",
+      "key": "kokBoru",
+      "fragments": [
+        {
+          "length": 1586,
+          "hash": 1969720013
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "body",
+      "key": "embroideredVest",
+      "fragments": [
+        {
+          "length": 5065,
+          "hash": 1693572954
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "body",
+      "key": "laptop",
+      "fragments": [
+        {
+          "length": 3408,
+          "hash": 71638375
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "body",
+      "key": "ranger",
+      "fragments": [
+        {
+          "length": 2558,
+          "hash": 22210381
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "body",
+      "key": "komuz",
+      "fragments": [
+        {
+          "length": 4315,
+          "hash": 1488046357
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "body",
+      "key": "doctor",
+      "fragments": [
+        {
+          "length": 1687,
+          "hash": 2049611509
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "body",
+      "key": "apples",
+      "fragments": [
+        {
+          "length": 4943,
+          "hash": 542299427
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "body",
+      "key": "sheepskin",
+      "fragments": [
+        {
+          "length": 2119,
+          "hash": 1829093687
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "faceDetails",
+      "key": "calm",
+      "fragments": [
+        {
+          "length": 2677,
+          "hash": 743809890
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "faceDetails",
+      "key": "smile",
+      "fragments": [
+        {
+          "length": 1728,
+          "hash": 176992850
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "faceDetails",
+      "key": "laugh",
+      "fragments": [
+        {
+          "length": 3760,
+          "hash": 106394175
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "faceDetails",
+      "key": "smirk",
+      "fragments": [
+        {
+          "length": 586,
+          "hash": 1560171685
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "faceDetails",
+      "key": "kind",
+      "fragments": [
+        {
+          "length": 561,
+          "hash": 980527407
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "faceDetails",
+      "key": "wise",
+      "fragments": [
+        {
+          "length": 710,
+          "hash": 313857133
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "faceDetails",
+      "key": "grin",
+      "fragments": [
+        {
+          "length": 2344,
+          "hash": 266567648
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "faceDetails",
+      "key": "wink",
+      "fragments": [
+        {
+          "length": 2189,
+          "hash": 1662993422
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "faceDetails",
+      "key": "serene",
+      "fragments": [
+        {
+          "length": 440,
+          "hash": 1877084828
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "faceDetails",
+      "key": "joy",
+      "fragments": [
+        {
+          "length": 511,
+          "hash": 1802440225
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "faceDetails",
+      "key": "gentle",
+      "fragments": [
+        {
+          "length": 458,
+          "hash": 456880464
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "faceDetails",
+      "key": "bright",
+      "fragments": [
+        {
+          "length": 439,
+          "hash": 1886529803
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "faceDetails",
+      "key": "confident",
+      "fragments": [
+        {
+          "length": 481,
+          "hash": 71330246
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "faceDetails",
+      "key": "open",
+      "fragments": [
+        {
+          "length": 393,
+          "hash": 1116758101
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "faceDetails",
+      "key": "glance",
+      "fragments": [
+        {
+          "length": 481,
+          "hash": 341962835
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "glasses",
+      "key": "round",
+      "fragments": [
+        {
+          "length": 1145,
+          "hash": 1670648246
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "glasses",
+      "key": "square",
+      "fragments": [
+        {
+          "length": 1378,
+          "hash": 129464311
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "glasses",
+      "key": "shades",
+      "fragments": [
+        {
+          "length": 1317,
+          "hash": 374617803
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "glasses",
+      "key": "frames",
+      "fragments": [
+        {
+          "length": 1377,
+          "hash": 1721084160
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "hair",
+      "key": "crop",
+      "fragments": [
+        {
+          "length": 1039,
+          "hash": 1392829970
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "hair",
+      "key": "sidePart",
+      "fragments": [
+        {
+          "length": 378,
+          "hash": 2038208024
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "hair",
+      "key": "bun",
+      "fragments": [
+        {
+          "length": 915,
+          "hash": 974831096
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "hair",
+      "key": "curls",
+      "fragments": [
+        {
+          "length": 481,
+          "hash": 1064790448
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "hair",
+      "key": "braids",
+      "fragments": [
+        {
+          "length": 5888,
+          "hash": 1393661270
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "hair",
+      "key": "ponytail",
+      "fragments": [
+        {
+          "length": 538,
+          "hash": 242682107
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "hair",
+      "key": "bob",
+      "fragments": [
+        {
+          "length": 395,
+          "hash": 1911207484
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "hair",
+      "key": "fringe",
+      "fragments": [
+        {
+          "length": 620,
+          "hash": 39395131
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "hair",
+      "key": "akKalpak",
+      "fragments": [
+        {
+          "length": 3849,
+          "hash": 1558278137
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "hair",
+      "key": "feltKalpak",
+      "fragments": [
+        {
+          "length": 2372,
+          "hash": 16736170
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "hair",
+      "key": "featherTebetey",
+      "fragments": [
+        {
+          "length": 8933,
+          "hash": 967309885
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "hair",
+      "key": "tebetey",
+      "fragments": [
+        {
+          "length": 763,
+          "hash": 2111827598
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "hair",
+      "key": "bishkekCap",
+      "fragments": [
+        {
+          "length": 2014,
+          "hash": 361067278
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "hair",
+      "key": "kerchief",
+      "fragments": [
+        {
+          "length": 5679,
+          "hash": 1742944499
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "hair",
+      "key": "beanie",
+      "fragments": [
+        {
+          "length": 761,
+          "hash": 1299198670
+        }
+      ]
+    },
+    {
+      "theme": "kykenchiki",
+      "category": "hair",
+      "key": "bucketHat",
+      "fragments": [
+        {
+          "length": 620,
+          "hash": 1459029689
+        }
+      ]
+    },
+    {
       "theme": "kyute",
       "category": "hair",
       "key": "bob",

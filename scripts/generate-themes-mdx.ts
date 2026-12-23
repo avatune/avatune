@@ -200,11 +200,14 @@ function getThemeId(packageName: string): string {
  * Generates the Examples section with avatar previews
  */
 function generateExamplesSection(themeId: string): string {
+  // Show the komuz player, a feather tebetey and an everyday Bishkek cap.
+  const seeds =
+    themeId === 'kykenchiki'
+      ? ['kykenchiki-1122', 'kykenchiki-1981', 'kykenchiki-1701']
+      : ['example-12345', 'example-678910', 'example-101112131415']
   return `
 <div className="my-8 flex flex-wrap justify-center gap-4">
-  <AvatarUsagePreview themeId="${themeId}" seed="example-12345" size={200} />
-  <AvatarUsagePreview themeId="${themeId}" seed="example-678910" size={200} />
-  <AvatarUsagePreview themeId="${themeId}" seed="example-101112131415" size={200} />
+${seeds.map((seed) => `  <AvatarUsagePreview themeId="${themeId}" seed="${seed}" size={200} />`).join('\n')}
 </div>`
 }
 
@@ -219,58 +222,18 @@ source: "packages/themes/${theme.packageName}/README.md"
 ---`
 }
 
-/**
- * Generates the complete MDX content for a theme
- */
-function generateThemeMDX(theme: ThemeInfo): string {
+function generateUsage(theme: ThemeInfo): string {
   const {
     packageName,
     assetsPackageName,
     displayName,
-    hasCredits,
-    creditsContent,
     exampleItems,
+    usageContent,
   } = theme
-
-  // Use actual items from theme or fallback to generic examples
+  if (usageContent) return usageContent
   const hairExample = exampleItems?.hair || 'braids'
   const bodyExample = exampleItems?.body || 'sweaterVest'
-
   const sections: string[] = []
-
-  // Frontmatter
-  sections.push(generateFrontmatter(theme))
-  sections.push('')
-
-  // Get assets for import generation
-  const packagesDir = join(process.cwd(), 'packages')
-  const svgDir = join(packagesDir, 'assets', assetsPackageName, 'src', 'svg')
-
-  if (existsSync(svgDir)) {
-    const assets = findSvgFiles(svgDir)
-    sections.push(generateAssetImports(assets, assetsPackageName))
-  }
-  sections.push('')
-
-  // Source reference
-  sections.push(`> Source: \`packages/assets/${assetsPackageName}/README.md\``)
-  sections.push('')
-
-  // Introduction
-  sections.push(
-    `Avatar theme for Avatune using ${displayName.toLowerCase()} design assets.`,
-  )
-  sections.push('')
-
-  // Examples
-  const themeId = getThemeId(packageName)
-  sections.push(generateExamplesSection(themeId))
-  sections.push('')
-
-  // Installation
-  sections.push(generateInstallationSectionMDX(packageName))
-  sections.push('')
-
   // Usage
   sections.push('## Usage')
   sections.push('')
@@ -367,6 +330,57 @@ function generateThemeMDX(theme: ThemeInfo): string {
     `import { HairShort, EyesBoring, MouthSmile } from '@avatune/${assetsPackageName}/vue';`,
   )
   sections.push('```')
+  return sections.join('\n')
+}
+
+/**
+ * Generates the complete MDX content for a theme
+ */
+function generateThemeMDX(theme: ThemeInfo): string {
+  const {
+    packageName,
+    assetsPackageName,
+    displayName,
+    hasCredits,
+    creditsContent,
+  } = theme
+
+  const sections: string[] = []
+
+  // Frontmatter
+  sections.push(generateFrontmatter(theme))
+  sections.push('')
+
+  // Get assets for import generation
+  const packagesDir = join(process.cwd(), 'packages')
+  const svgDir = join(packagesDir, 'assets', assetsPackageName, 'src', 'svg')
+
+  if (existsSync(svgDir)) {
+    const assets = findSvgFiles(svgDir)
+    sections.push(generateAssetImports(assets, assetsPackageName))
+  }
+  sections.push('')
+
+  // Source reference
+  sections.push(`> Source: \`packages/assets/${assetsPackageName}/README.md\``)
+  sections.push('')
+
+  // Introduction
+  sections.push(
+    `Avatar theme for Avatune using ${displayName.toLowerCase()} design assets.`,
+  )
+  sections.push('')
+
+  // Examples
+  const themeId = getThemeId(packageName)
+  sections.push(generateExamplesSection(themeId))
+  sections.push('')
+
+  // Installation
+  sections.push(generateInstallationSectionMDX(packageName))
+  sections.push('')
+
+  sections.push(generateUsage(theme))
   sections.push('')
 
   // Available Assets

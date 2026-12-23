@@ -1,0 +1,22 @@
+<svg width="468" height="352" viewBox="0 0 234 176" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(70 -73)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-64 222C-60 173 -60 134 -19 122L16 107L75 102C113 116 145 121 151 153Q163 208 155 230Q149 242 79 241C41 243 -11 243 -45 237Q-65 235 -64 222Z" fill="#925135" stroke="#19191c" stroke-width="4"/>
+<path d="M-29 172Q-12 189 -19 219L-7 237L-28 236Q-19 220 -29 172M118 155Q109 190 117 237L138 235Q120 226 122 208L130 212Q117 186 118 155" fill="#612f23"/>
+<path d="M-18 239Q-13 219 -19 180M115 239Q115 205 120 170" fill="none" stroke="#19191c" stroke-width="3"/>
+<path d="M-50 184L-41 167L-44 178L-32 174ZM143 167Q142 187 130 197Q147 187 143 167M-42 226Q-41 213 -47 208Q-38 211 -34 231" fill="#19191c"/>
+<path d="M29 79Q35 101 14 108Q31 136 60 134L82 109L65 100L64 85Z" fill="currentColor" stroke="#19191c" stroke-width="3.4"/>
+<path d="M29 90Q56 106 68 97L64 107Q39 107 29 90" fill="#e16d44f0"/>
+<path d="M-18 116Q-9 90 19 94Q37 137 55 152Q75 133 78 100Q98 95 119 123Q97 152 71 179L56 240H34L45 177Z" fill="#fffdf7" stroke="#19191c" stroke-width="3.3"/>
+<path d="M10 117L50 167L92 117M2 133L17 153M82 152L96 133" fill="none" stroke="#ac6d3e" stroke-width="3.3"/>
+<circle cx="55" cy="158" r="2.7" fill="#fffdf7" stroke="#19191c" stroke-width="1.5"/>
+<circle cx="55" cy="180" r="2.7" fill="#fffdf7" stroke="#19191c" stroke-width="1.5"/>
+<circle cx="55" cy="202" r="2.7" fill="#fffdf7" stroke="#19191c" stroke-width="1.5"/>
+<circle cx="55" cy="224" r="2.7" fill="#fffdf7" stroke="#19191c" stroke-width="1.5"/>
+<path d="M116 234L111 101C112 73 143 70 147 94Q147 107 137 107Q130 105 134 96Q127 84 123 101L128 234Z" fill="#ab6735" stroke="#19191c" stroke-width="3.2"/>
+<path d="M115 108L124 113M115 116L124 121M117 132L125 137M118 139L125 144" fill="none" stroke="#ffb931" stroke-width="2.5"/>
+<path d="M100 198Q105 184 100 170Q93 159 100 151L115 142Q122 142 119 151L114 155L130 150Q140 150 135 159Q142 160 137 168Q143 174 136 179Q139 188 126 194L124 207Z" fill="currentColor" stroke="#19191c" stroke-width="3.3"/>
+<path d="M135 159L119 163M137 168L120 173M136 179L123 183M114 155L108 160" fill="none" stroke="#19191c" stroke-width="2.2"/>
+<path d="M80 237L94 184Q125 190 145 208Q156 248 80 237Z" fill="#925135" stroke="#19191c" stroke-width="3.2"/>
+<path d="M87 200L91 181Q121 181 146 204L142 221Q122 203 87 200Z" fill="#fffdf7" stroke="#19191c" stroke-width="2.8"/>
+</g>
+</svg>

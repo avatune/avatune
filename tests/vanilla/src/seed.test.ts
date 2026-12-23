@@ -3,6 +3,7 @@ import ashleyTheme from '@avatune/ashley-seo-theme/vanilla'
 import ashleyyTheme from '@avatune/ashleyy-theme/vanilla'
 import cyberpunkTheme from '@avatune/cyberpunk-theme/vanilla'
 import fatinVerseTheme from '@avatune/fatin-verse-theme/vanilla'
+import kykenchikiTheme from '@avatune/kykenchiki-theme/vanilla'
 import kyuteTheme from '@avatune/kyute-theme/vanilla'
 import micahTheme from '@avatune/micah-theme/vanilla'
 import miniavsTheme from '@avatune/miniavs-theme/vanilla'
@@ -27,6 +28,7 @@ const THEMES = {
   ashleyy: ashleyyTheme,
   cyberpunk: cyberpunkTheme,
   'fatin-verse': fatinVerseTheme,
+  kykenchiki: kykenchikiTheme,
   kyute: kyuteTheme,
   micah: micahTheme,
   miniavs: miniavsTheme,

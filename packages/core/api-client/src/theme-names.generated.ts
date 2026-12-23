@@ -6,6 +6,7 @@ export const themeNames = [
   'ashleyy',
   'cyberpunk',
   'fatin-verse',
+  'kykenchiki',
   'kyute',
   'micah',
   'miniavs',

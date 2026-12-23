@@ -3,6 +3,7 @@ import ashleyseoTheme from '@avatune/ashley-seo-theme/angular'
 import ashleyyTheme from '@avatune/ashleyy-theme/angular'
 import cyberpunkTheme from '@avatune/cyberpunk-theme/angular'
 import fatinverseTheme from '@avatune/fatin-verse-theme/angular'
+import kykenchikiTheme from '@avatune/kykenchiki-theme/angular'
 import kyuteTheme from '@avatune/kyute-theme/angular'
 import micahTheme from '@avatune/micah-theme/angular'
 import miniavsTheme from '@avatune/miniavs-theme/angular'
@@ -84,6 +85,8 @@ export const Ashleyy = createStory(ashleyyTheme)
 export const Cyberpunk = createStory(cyberpunkTheme)
 
 export const FatinVerse = createStory(fatinverseTheme)
+
+export const Kykenchiki = createStory(kykenchikiTheme)
 
 export const Kyute = createStory(kyuteTheme)
 

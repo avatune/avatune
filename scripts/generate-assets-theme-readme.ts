@@ -15,46 +15,15 @@ import {
   type ThemeInfo,
 } from './shared'
 
-function generateREADME(theme: ThemeInfo): string {
-  const {
-    packageName,
-    assetsPackageName,
-    displayName,
-    hasCredits,
-    creditsContent,
-    exampleItems,
-  } = theme
-
-  // Use actual items from theme or fallback to generic examples
+function generateUsage({
+  packageName,
+  usageContent,
+  exampleItems,
+}: ThemeInfo): string {
+  if (usageContent) return usageContent
   const hairExample = exampleItems?.hair || 'braids'
   const bodyExample = exampleItems?.body || 'sweaterVest'
-
   const sections: string[] = []
-
-  // Header
-  sections.push(`# @avatune/${packageName}`)
-  sections.push('')
-  sections.push(
-    `[![npm version](https://img.shields.io/npm/v/@avatune/${packageName})](https://www.npmjs.com/package/@avatune/${packageName})`,
-  )
-  sections.push(
-    `[![npm bundle size](https://img.shields.io/npm/unpacked-size/@avatune/${packageName})](https://www.npmjs.com/package/@avatune/${packageName})`,
-  )
-  sections.push('')
-  sections.push(
-    `Avatar theme for Avatune using ${displayName.toLowerCase()} design assets.`,
-  )
-  sections.push('')
-
-  // Installation
-  sections.push('## Installation')
-  sections.push('')
-  sections.push('```bash')
-  sections.push(`npm install @avatune/${packageName}`)
-  sections.push('```')
-  sections.push('')
-
-  // Usage
   sections.push('## Usage')
   sections.push('')
   sections.push(
@@ -89,6 +58,44 @@ function generateREADME(theme: ThemeInfo): string {
 
   // Customization
   sections.push(generateCustomizationSection(hairExample, bodyExample))
+  return sections.join('\n')
+}
+
+function generateREADME(theme: ThemeInfo): string {
+  const {
+    packageName,
+    assetsPackageName,
+    displayName,
+    hasCredits,
+    creditsContent,
+  } = theme
+
+  const sections: string[] = []
+
+  // Header
+  sections.push(`# @avatune/${packageName}`)
+  sections.push('')
+  sections.push(
+    `[![npm version](https://img.shields.io/npm/v/@avatune/${packageName})](https://www.npmjs.com/package/@avatune/${packageName})`,
+  )
+  sections.push(
+    `[![npm bundle size](https://img.shields.io/npm/unpacked-size/@avatune/${packageName})](https://www.npmjs.com/package/@avatune/${packageName})`,
+  )
+  sections.push('')
+  sections.push(
+    `Avatar theme for Avatune using ${displayName.toLowerCase()} design assets.`,
+  )
+  sections.push('')
+
+  // Installation
+  sections.push('## Installation')
+  sections.push('')
+  sections.push('```bash')
+  sections.push(`npm install @avatune/${packageName}`)
+  sections.push('```')
+  sections.push('')
+
+  sections.push(generateUsage(theme))
   sections.push('')
 
   // Design Assets

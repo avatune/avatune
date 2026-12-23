@@ -63,6 +63,7 @@ Every theme supports React, React Native, Angular, SolidJS, Vue, Svelte, and Van
 | Ashleyy | [`@avatune/ashleyy-theme`](./packages/themes/ashleyy-theme) |
 | Cyberpunk | [`@avatune/cyberpunk-theme`](./packages/themes/cyberpunk-theme) |
 | Fatin Verse | [`@avatune/fatin-verse-theme`](./packages/themes/fatin-verse-theme) |
+| Kykenchiki | [`@avatune/kykenchiki-theme`](./packages/themes/kykenchiki-theme) |
 | Kyute | [`@avatune/kyute-theme`](./packages/themes/kyute-theme) |
 | Micah | [`@avatune/micah-theme`](./packages/themes/micah-theme) |
 | Miniavs | [`@avatune/miniavs-theme`](./packages/themes/miniavs-theme) |

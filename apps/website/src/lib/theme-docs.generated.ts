@@ -28,6 +28,11 @@ export const themeDocItems: ThemeDocItem[] = [
     previewId: 'fatin-verse',
     slugs: ['packages', 'fatin-verse-theme'],
   },
+  {
+    label: 'Kykenchiki',
+    previewId: 'kykenchiki',
+    slugs: ['packages', 'kykenchiki-theme'],
+  },
   { label: 'Kyute', previewId: 'kyute', slugs: ['packages', 'kyute-theme'] },
   { label: 'Micah', previewId: 'micah', slugs: ['packages', 'micah-theme'] },
   {

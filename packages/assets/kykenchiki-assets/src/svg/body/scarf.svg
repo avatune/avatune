@@ -1,0 +1,20 @@
+<svg width="468" height="350" viewBox="0 0 234 175" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(70 -74)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-64 222C-60 173 -60 134 -19 122L16 107L75 102C113 116 145 121 151 153Q163 208 155 230Q149 242 79 241C41 243 -11 243 -45 237Q-65 235 -64 222Z" fill="#36515e" stroke="#19191c" stroke-width="4"/>
+<path d="M-29 172Q-12 189 -19 219L-7 237L-28 236Q-19 220 -29 172M118 155Q109 190 117 237L138 235Q120 226 122 208L130 212Q117 186 118 155" fill="#22323e"/>
+<path d="M-18 239Q-13 219 -19 180M115 239Q115 205 120 170" fill="none" stroke="#19191c" stroke-width="3"/>
+<path d="M-50 184L-41 167L-44 178L-32 174ZM143 167Q142 187 130 197Q147 187 143 167M-42 226Q-41 213 -47 208Q-38 211 -34 231" fill="#19191c"/>
+<path d="M1 110Q51 94 95 111L76 240H17Z" fill="#fffdf7" stroke="#19191c" stroke-width="2.8"/>
+<path d="M29 79Q35 101 14 108Q31 136 60 134L82 109L65 100L64 85Z" fill="currentColor" stroke="#19191c" stroke-width="3.4"/>
+<path d="M29 90Q56 106 68 97L64 107Q39 107 29 90" fill="#e16d44f0"/>
+<path d="M-9 116L15 100L48 137L59 241L19 240L11 166L-3 152L9 140ZM108 117L81 99L55 136L60 241L86 240L92 168L116 149L102 140Z" fill="#36515e" stroke="#19191c" stroke-width="3.1"/>
+<path d="M17 107L42 144L52 239M82 105L62 147L65 238" fill="none" stroke="#22323e" stroke-width="2.1"/>
+<circle cx="55" cy="158" r="2.7" fill="#fffdf7" stroke="#19191c" stroke-width="1.5"/>
+<circle cx="55" cy="180" r="2.7" fill="#fffdf7" stroke="#19191c" stroke-width="1.5"/>
+<circle cx="55" cy="202" r="2.7" fill="#fffdf7" stroke="#19191c" stroke-width="1.5"/>
+<circle cx="55" cy="224" r="2.7" fill="#fffdf7" stroke="#19191c" stroke-width="1.5"/>
+<path d="M-3 110Q11 82 26 92Q49 113 79 103Q103 95 112 119L85 135L98 219L69 222L61 142Q24 141 -3 110Z" fill="#ee5136" stroke="#19191c" stroke-width="3.4"/>
+<path d="M4 101Q53 152 105 109M68 144L85 217" fill="none" stroke="#ffb931" stroke-width="3"/>
+<path d="M14 99Q49 128 88 108M71 222L73 230M80 222L81 230M87 222L89 229M95 220L98 228" fill="none" stroke="#19191c" stroke-width="2.2"/>
+</g>
+</svg>

@@ -2,6 +2,7 @@ import ashleyseoTheme from '@avatune/ashley-seo-theme/vanilla'
 import ashleyyTheme from '@avatune/ashleyy-theme/vanilla'
 import cyberpunkTheme from '@avatune/cyberpunk-theme/vanilla'
 import fatinverseTheme from '@avatune/fatin-verse-theme/vanilla'
+import kykenchikiTheme from '@avatune/kykenchiki-theme/vanilla'
 import kyuteTheme from '@avatune/kyute-theme/vanilla'
 import micahTheme from '@avatune/micah-theme/vanilla'
 import miniavsTheme from '@avatune/miniavs-theme/vanilla'
@@ -30,6 +31,7 @@ type AshleySeoArgs = Omit<AvatarArgs<typeof ashleyseoTheme>, 'theme'>
 type AshleyyArgs = Omit<AvatarArgs<typeof ashleyyTheme>, 'theme'>
 type CyberpunkArgs = Omit<AvatarArgs<typeof cyberpunkTheme>, 'theme'>
 type FatinVerseArgs = Omit<AvatarArgs<typeof fatinverseTheme>, 'theme'>
+type KykenchikiArgs = Omit<AvatarArgs<typeof kykenchikiTheme>, 'theme'>
 type KyuteArgs = Omit<AvatarArgs<typeof kyuteTheme>, 'theme'>
 type MicahArgs = Omit<AvatarArgs<typeof micahTheme>, 'theme'>
 type MiniavsArgs = Omit<AvatarArgs<typeof miniavsTheme>, 'theme'>
@@ -126,6 +128,21 @@ export const FatinVerse: StoryObj<FatinVerseArgs> = {
   render: (args: FatinVerseArgs) => {
     return avatar({
       theme: fatinverseTheme,
+      ...args,
+      borderRadius: toBorderRadius(args.borderRadius),
+    })
+  },
+  args: {
+    size: 300,
+    borderRadius: 50,
+  },
+}
+
+export const Kykenchiki: StoryObj<KykenchikiArgs> = {
+  argTypes: getArgTypes(kykenchikiTheme),
+  render: (args: KykenchikiArgs) => {
+    return avatar({
+      theme: kykenchikiTheme,
       ...args,
       borderRadius: toBorderRadius(args.borderRadius),
     })
@@ -321,6 +338,7 @@ const themes = {
   Ashleyy: ashleyyTheme,
   Cyberpunk: cyberpunkTheme,
   'Fatin Verse': fatinverseTheme,
+  Kykenchiki: kykenchikiTheme,
   Kyute: kyuteTheme,
   Micah: micahTheme,
   Miniavs: miniavsTheme,

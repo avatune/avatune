@@ -1,0 +1,285 @@
+---
+title: "@avatune/kykenchiki-theme"
+description: "Avatar theme for Avatune using Kykenchiki assets."
+source: "packages/themes/kykenchiki-theme/README.md"
+---
+
+import {
+  accessoriesDot,
+  accessoriesEarbud,
+  accessoriesHoop,
+  accessoriesJewel,
+  bodyAlaToo,
+  bodyApples,
+  bodyBook,
+  bodyCamera,
+  bodyChapan,
+  bodyChyptama,
+  bodyDoctor,
+  bodyEmbroideredVest,
+  bodyHoodie,
+  bodyKokBoru,
+  bodyKomuz,
+  bodyLaptop,
+  bodyRanger,
+  bodyScarf,
+  bodySheepskin,
+  bodyShyrdak,
+  bodySkiJacket,
+  bodyTumar,
+  faceDetailsBright,
+  faceDetailsCalm,
+  faceDetailsConfident,
+  faceDetailsGentle,
+  faceDetailsGlance,
+  faceDetailsGrin,
+  faceDetailsJoy,
+  faceDetailsKind,
+  faceDetailsLaugh,
+  faceDetailsOpen,
+  faceDetailsSerene,
+  faceDetailsSmile,
+  faceDetailsSmirk,
+  faceDetailsWink,
+  faceDetailsWise,
+  glassesFrames,
+  glassesRound,
+  glassesShades,
+  glassesSquare,
+  hairAkKalpak,
+  hairBeanie,
+  hairBishkekCap,
+  hairBob,
+  hairBraids,
+  hairBucketHat,
+  hairBun,
+  hairCrop,
+  hairCurls,
+  hairFeatherTebetey,
+  hairFeltKalpak,
+  hairFringe,
+  hairKerchief,
+  hairPonytail,
+  hairSidePart,
+  hairTebetey,
+  headStandard,
+} from '@avatune/kykenchiki-assets/svg';
+
+> Source: `packages/assets/kykenchiki-assets/README.md`
+
+Avatar theme for Avatune using kykenchiki design assets.
+
+
+<div className="my-8 flex flex-wrap justify-center gap-4">
+  <AvatarUsagePreview themeId="kykenchiki" seed="kykenchiki-1122" size={200} />
+  <AvatarUsagePreview themeId="kykenchiki" seed="kykenchiki-1981" size={200} />
+  <AvatarUsagePreview themeId="kykenchiki" seed="kykenchiki-1701" size={200} />
+</div>
+
+## Installation
+
+```package-install
+@avatune/kykenchiki-theme
+```
+
+## Usage
+
+[Kykenchiki](https://snqb.github.io/kykenchiki/) draws portraits inspired by everyday life in Kyrgyzstan. Start with a seed or pick a few details. The seed determines all remaining choices in Avatune; the original standalone generator uses a different selection algorithm.
+
+### React
+
+Install `@avatune/react` alongside the theme. This example gives Mirbek an *ak kalpak* (a white felt hat) and a *komuz* (a three-stringed instrument).
+
+```tsx
+import { Avatar } from '@avatune/react'
+import theme from '@avatune/kykenchiki-theme/react'
+
+export function Mirbek() {
+  return (
+    <Avatar
+      theme={theme}
+      size={300}
+      seed="Мирбек"
+      hair="akKalpak"
+      body="komuz"
+      faceDetails="confident"
+      headColor="#eeac74"
+      glasses="none"
+      accessories="none"
+    />
+  )
+}
+```
+
+### Vanilla JavaScript
+
+```ts
+import { avatar } from '@avatune/vanilla'
+import theme from '@avatune/kykenchiki-theme/vanilla'
+
+const svg = avatar({ theme, seed: 'Ысык-Көл', size: 300 })
+const image = document.createElement('img')
+image.src = `data:image/svg+xml,${encodeURIComponent(svg)}`
+image.alt = 'Kykenchiki portrait'
+document.body.append(image)
+```
+
+For Vue, Svelte, Angular, SolidJS or React Native, use the matching renderer and import this theme from `/vue`, `/svelte`, `/angular`, `/solidjs` or `/react-native` instead of `/react`.
+
+### Swift
+
+Use the `AvatuneKykenchiki` and `AvatuneRender` products from [avatune-swift](https://github.com/avatune/avatune-swift).
+
+```swift
+import AvatuneKykenchiki
+import AvatuneRender
+import SwiftUI
+
+struct Portrait: View {
+    var body: some View {
+        AvatarView(KykenchikiAvatar(seed: .string("Ысык-Көл")))
+            .frame(width: 300, height: 300)
+    }
+}
+```
+
+## Customization
+
+- `hair` selects one of 16 hairstyles and fitted head coverings, including `braids`, `akKalpak`, `featherTebetey` and `bishkekCap`.
+- `body` selects one of 18 outfits. Hands and props stay together, from the `komuz` to the `camera` and `laptop`.
+- `faceDetails` selects a complete expression, such as `smile`, `wink` or `confident`. The eyes and mouth are drawn together.
+- `headColor` also colors the neck and hands. Leave `bodyColor` unset to keep them in sync. Fabric colors belong to the illustration.
+- `glasses` and `accessories` are optional. Use `none` to hide either layer.
+
+### Individual assets
+
+```ts
+import { bodyKomuz, faceDetailsConfident, hairAkKalpak } from '@avatune/kykenchiki-assets/svg'
+import { BodyKomuz, FaceDetailsConfident, HairAkKalpak } from '@avatune/kykenchiki-assets/react'
+```
+
+### Available Assets
+
+#### Accessories
+
+| Preview | Filename |
+|---------|----------|
+| <AssetPreview svg={accessoriesDot} title="dot" hideCaption /> | `dot` |
+| <AssetPreview svg={accessoriesEarbud} title="earbud" hideCaption /> | `earbud` |
+| <AssetPreview svg={accessoriesHoop} title="hoop" hideCaption /> | `hoop` |
+| <AssetPreview svg={accessoriesJewel} title="jewel" hideCaption /> | `jewel` |
+
+#### Body
+
+| Preview | Filename |
+|---------|----------|
+| <AssetPreview svg={bodyAlaToo} title="alaToo" hideCaption /> | `alaToo` |
+| <AssetPreview svg={bodyApples} title="apples" hideCaption /> | `apples` |
+| <AssetPreview svg={bodyBook} title="book" hideCaption /> | `book` |
+| <AssetPreview svg={bodyCamera} title="camera" hideCaption /> | `camera` |
+| <AssetPreview svg={bodyChapan} title="chapan" hideCaption /> | `chapan` |
+| <AssetPreview svg={bodyChyptama} title="chyptama" hideCaption /> | `chyptama` |
+| <AssetPreview svg={bodyDoctor} title="doctor" hideCaption /> | `doctor` |
+| <AssetPreview svg={bodyEmbroideredVest} title="embroideredVest" hideCaption /> | `embroideredVest` |
+| <AssetPreview svg={bodyHoodie} title="hoodie" hideCaption /> | `hoodie` |
+| <AssetPreview svg={bodyKokBoru} title="kokBoru" hideCaption /> | `kokBoru` |
+| <AssetPreview svg={bodyKomuz} title="komuz" hideCaption /> | `komuz` |
+| <AssetPreview svg={bodyLaptop} title="laptop" hideCaption /> | `laptop` |
+| <AssetPreview svg={bodyRanger} title="ranger" hideCaption /> | `ranger` |
+| <AssetPreview svg={bodyScarf} title="scarf" hideCaption /> | `scarf` |
+| <AssetPreview svg={bodySheepskin} title="sheepskin" hideCaption /> | `sheepskin` |
+| <AssetPreview svg={bodyShyrdak} title="shyrdak" hideCaption /> | `shyrdak` |
+| <AssetPreview svg={bodySkiJacket} title="skiJacket" hideCaption /> | `skiJacket` |
+| <AssetPreview svg={bodyTumar} title="tumar" hideCaption /> | `tumar` |
+
+#### FaceDetails
+
+| Preview | Filename |
+|---------|----------|
+| <AssetPreview svg={faceDetailsBright} title="bright" hideCaption /> | `bright` |
+| <AssetPreview svg={faceDetailsCalm} title="calm" hideCaption /> | `calm` |
+| <AssetPreview svg={faceDetailsConfident} title="confident" hideCaption /> | `confident` |
+| <AssetPreview svg={faceDetailsGentle} title="gentle" hideCaption /> | `gentle` |
+| <AssetPreview svg={faceDetailsGlance} title="glance" hideCaption /> | `glance` |
+| <AssetPreview svg={faceDetailsGrin} title="grin" hideCaption /> | `grin` |
+| <AssetPreview svg={faceDetailsJoy} title="joy" hideCaption /> | `joy` |
+| <AssetPreview svg={faceDetailsKind} title="kind" hideCaption /> | `kind` |
+| <AssetPreview svg={faceDetailsLaugh} title="laugh" hideCaption /> | `laugh` |
+| <AssetPreview svg={faceDetailsOpen} title="open" hideCaption /> | `open` |
+| <AssetPreview svg={faceDetailsSerene} title="serene" hideCaption /> | `serene` |
+| <AssetPreview svg={faceDetailsSmile} title="smile" hideCaption /> | `smile` |
+| <AssetPreview svg={faceDetailsSmirk} title="smirk" hideCaption /> | `smirk` |
+| <AssetPreview svg={faceDetailsWink} title="wink" hideCaption /> | `wink` |
+| <AssetPreview svg={faceDetailsWise} title="wise" hideCaption /> | `wise` |
+
+#### Glasses
+
+| Preview | Filename |
+|---------|----------|
+| <AssetPreview svg={glassesFrames} title="frames" hideCaption /> | `frames` |
+| <AssetPreview svg={glassesRound} title="round" hideCaption /> | `round` |
+| <AssetPreview svg={glassesShades} title="shades" hideCaption /> | `shades` |
+| <AssetPreview svg={glassesSquare} title="square" hideCaption /> | `square` |
+
+#### Hair
+
+| Preview | Filename |
+|---------|----------|
+| <AssetPreview svg={hairAkKalpak} title="akKalpak" hideCaption /> | `akKalpak` |
+| <AssetPreview svg={hairBeanie} title="beanie" hideCaption /> | `beanie` |
+| <AssetPreview svg={hairBishkekCap} title="bishkekCap" hideCaption /> | `bishkekCap` |
+| <AssetPreview svg={hairBob} title="bob" hideCaption /> | `bob` |
+| <AssetPreview svg={hairBraids} title="braids" hideCaption /> | `braids` |
+| <AssetPreview svg={hairBucketHat} title="bucketHat" hideCaption /> | `bucketHat` |
+| <AssetPreview svg={hairBun} title="bun" hideCaption /> | `bun` |
+| <AssetPreview svg={hairCrop} title="crop" hideCaption /> | `crop` |
+| <AssetPreview svg={hairCurls} title="curls" hideCaption /> | `curls` |
+| <AssetPreview svg={hairFeatherTebetey} title="featherTebetey" hideCaption /> | `featherTebetey` |
+| <AssetPreview svg={hairFeltKalpak} title="feltKalpak" hideCaption /> | `feltKalpak` |
+| <AssetPreview svg={hairFringe} title="fringe" hideCaption /> | `fringe` |
+| <AssetPreview svg={hairKerchief} title="kerchief" hideCaption /> | `kerchief` |
+| <AssetPreview svg={hairPonytail} title="ponytail" hideCaption /> | `ponytail` |
+| <AssetPreview svg={hairSidePart} title="sidePart" hideCaption /> | `sidePart` |
+| <AssetPreview svg={hairTebetey} title="tebetey" hideCaption /> | `tebetey` |
+
+#### Head
+
+| Preview | Filename |
+|---------|----------|
+| <AssetPreview svg={headStandard} title="standard" hideCaption /> | `standard` |
+
+## License & Credits
+
+### Theme License
+
+This theme package is licensed under MIT (see [LICENSE.md](license)).
+
+### Design Assets License
+
+[Kykenchiki](https://snqb.github.io/kykenchiki/) is a portrait collection inspired by everyday life in Kyrgyzstan. Original artwork and code © 2026 [snqb](https://github.com/snqb/kykenchiki), [MIT](https://github.com/snqb/kykenchiki/blob/main/LICENSE). Some character parts come from [Open Peeps](https://www.openpeeps.com/) by Pablo Stanley ([CC0](https://creativecommons.org/publicdomain/zero/1.0/)).
+
+Adapted from [Kykenchiki 1.0.0](https://github.com/snqb/kykenchiki/tree/98f9b115ea669fe94746424fa38edcc0c82a5533) for Avatune. The layers share a neck anchor. Headwear includes fitted hair, and each outfit keeps its hands and any objects they hold.
+
+For full details, see [CREDITS.md](credits).
+
+## Related Packages
+
+- [`@avatune/kykenchiki-assets`](https://github.com/avatune/avatune/tree/main/packages/assets/kykenchiki-assets) - SVG assets used by this theme
+- [`@avatune/react`](https://github.com/avatune/avatune/tree/main/packages/renderers/react) - React avatar renderer
+- [`@avatune/vue`](https://github.com/avatune/avatune/tree/main/packages/renderers/vue) - Vue avatar renderer
+- [`@avatune/svelte`](https://github.com/avatune/avatune/tree/main/packages/renderers/svelte) - Svelte avatar renderer
+- [`@avatune/angular`](https://github.com/avatune/avatune/tree/main/packages/renderers/angular) - Angular avatar renderer
+- [`@avatune/vanilla`](https://github.com/avatune/avatune/tree/main/packages/renderers/vanilla) - Vanilla JavaScript avatar renderer
+
+## Development
+
+```bash
+# Build the theme
+bun run build
+
+# Build in watch mode
+bun run dev
+
+# Type checking
+bun run check-types
+```

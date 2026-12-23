@@ -2,7 +2,7 @@
 import PackageDescription
 
 // AUTO-GENERATED THEMES BEGIN
-let themes = ["AshleySeo", "Ashleyy", "Cyberpunk", "FatinVerse", "Kyute", "Micah", "Miniavs", "Nevmstas", "Orks", "Pacovqzz", "PawelOlekMan", "PawelOlekWoman", "RetroCartoon", "ToonFlat", "VampireSkin", "Yanliu"]
+let themes = ["AshleySeo", "Ashleyy", "Cyberpunk", "FatinVerse", "Kykenchiki", "Kyute", "Micah", "Miniavs", "Nevmstas", "Orks", "Pacovqzz", "PawelOlekMan", "PawelOlekWoman", "RetroCartoon", "ToonFlat", "VampireSkin", "Yanliu"]
 // AUTO-GENERATED THEMES END
 
 // AvatuneCore is deliberately free of CoreGraphics so that theme data modules
