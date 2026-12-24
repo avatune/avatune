@@ -4,6 +4,7 @@ import ashleySeoTheme from '@avatune/ashley-seo-theme/react'
 import ashleyyTheme from '@avatune/ashleyy-theme/react'
 import cyberpunkTheme from '@avatune/cyberpunk-theme/react'
 import fatinVerseTheme from '@avatune/fatin-verse-theme/react'
+import kykenchikiTheme from '@avatune/kykenchiki-theme/react'
 import kyuteTheme from '@avatune/kyute-theme/react'
 import micahTheme from '@avatune/micah-theme/react'
 import miniavsTheme from '@avatune/miniavs-theme/react'
@@ -23,6 +24,7 @@ export type ThemeId =
   | 'ashleyy'
   | 'cyberpunk'
   | 'fatinVerse'
+  | 'kykenchiki'
   | 'kyute'
   | 'micah'
   | 'miniavs'
@@ -47,6 +49,7 @@ export const themeMap: Record<string, ReactTheme> = {
   ashleyy: ashleyyTheme,
   cyberpunk: cyberpunkTheme,
   fatinVerse: fatinVerseTheme,
+  kykenchiki: kykenchikiTheme,
   kyute: kyuteTheme,
   micah: micahTheme,
   miniavs: miniavsTheme,
@@ -67,6 +70,7 @@ export const themeMapBySlug: Record<string, ReactTheme> = {
   ashleyy: ashleyyTheme,
   cyberpunk: cyberpunkTheme,
   'fatin-verse': fatinVerseTheme,
+  kykenchiki: kykenchikiTheme,
   kyute: kyuteTheme,
   micah: micahTheme,
   miniavs: miniavsTheme,
@@ -97,6 +101,11 @@ export const themeInfos: ThemeInfo[] = [
     id: 'fatinVerse',
     label: 'Fatin Verse',
     packageName: '@avatune/fatin-verse-theme',
+  },
+  {
+    id: 'kykenchiki',
+    label: 'Kykenchiki',
+    packageName: '@avatune/kykenchiki-theme',
   },
   { id: 'kyute', label: 'Kyute', packageName: '@avatune/kyute-theme' },
   { id: 'micah', label: 'Micah', packageName: '@avatune/micah-theme' },

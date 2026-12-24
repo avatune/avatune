@@ -2283,6 +2283,735 @@
       }
     },
     {
+      "name": "kykenchiki",
+      "style": {
+        "size": 512,
+        "borderRadius": "50%"
+      },
+      "backgroundPalette": [
+        "#ffdf8e",
+        "#afd9fb",
+        "#efbbdb",
+        "#abdcc2",
+        "#c6bef6",
+        "#ffbda9"
+      ],
+      "categories": [
+        {
+          "category": "accessories",
+          "palette": [
+            "#19191c"
+          ],
+          "items": [
+            {
+              "key": "hoop",
+              "layer": 45,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.3476,
+                "yAbs": 0,
+                "yRatio": 0.49219999999999997
+              }
+            },
+            {
+              "key": "jewel",
+              "layer": 45,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.32420000000000004,
+                "yAbs": 0,
+                "yRatio": 0.4805
+              }
+            },
+            {
+              "key": "dot",
+              "layer": 45,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.35540000000000005,
+                "yAbs": 0,
+                "yRatio": 0.5156000000000001
+              }
+            },
+            {
+              "key": "earbud",
+              "layer": 45,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.34370000000000006,
+                "yAbs": 0,
+                "yRatio": 0.457
+              }
+            },
+            {
+              "key": "none",
+              "layer": 0,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0,
+                "yAbs": 0,
+                "yRatio": 0
+              }
+            }
+          ]
+        },
+        {
+          "category": "head",
+          "palette": [
+            "#f9c395",
+            "#eeac74",
+            "#d98c58",
+            "#ffdfc2",
+            "#b86b42",
+            "#8a4b35"
+          ],
+          "items": [
+            {
+              "key": "standard",
+              "layer": 10,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.33590000000000003,
+                "yAbs": 0,
+                "yRatio": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "category": "body",
+          "palette": [
+            "#f9c395",
+            "#eeac74",
+            "#d98c58",
+            "#ffdfc2",
+            "#b86b42",
+            "#8a4b35"
+          ],
+          "items": [
+            {
+              "key": "hoodie",
+              "layer": 5,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.031200000000000047,
+                "yAbs": 0,
+                "yRatio": 0.48829999999999996
+              }
+            },
+            {
+              "key": "chapan",
+              "layer": 5,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.027300000000000067,
+                "yAbs": 0,
+                "yRatio": 0.5156000000000001
+              }
+            },
+            {
+              "key": "chyptama",
+              "layer": 5,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.03510000000000008,
+                "yAbs": 0,
+                "yRatio": 0.5195
+              }
+            },
+            {
+              "key": "book",
+              "layer": 5,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.039000000000000055,
+                "yAbs": 0,
+                "yRatio": 0.5
+              }
+            },
+            {
+              "key": "scarf",
+              "layer": 5,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.039000000000000055,
+                "yAbs": 0,
+                "yRatio": 0.5
+              }
+            },
+            {
+              "key": "camera",
+              "layer": 5,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.039000000000000055,
+                "yAbs": 0,
+                "yRatio": 0.5
+              }
+            },
+            {
+              "key": "alaToo",
+              "layer": 5,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.050700000000000044,
+                "yAbs": 0,
+                "yRatio": 0.5
+              }
+            },
+            {
+              "key": "skiJacket",
+              "layer": 5,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.039000000000000055,
+                "yAbs": 0,
+                "yRatio": 0.5
+              }
+            },
+            {
+              "key": "tumar",
+              "layer": 5,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.04680000000000001,
+                "yAbs": 0,
+                "yRatio": 0.5
+              }
+            },
+            {
+              "key": "shyrdak",
+              "layer": 5,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.050700000000000044,
+                "yAbs": 0,
+                "yRatio": 0.5
+              }
+            },
+            {
+              "key": "kokBoru",
+              "layer": 5,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.039000000000000055,
+                "yAbs": 0,
+                "yRatio": 0.5
+              }
+            },
+            {
+              "key": "embroideredVest",
+              "layer": 5,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.04680000000000001,
+                "yAbs": 0,
+                "yRatio": 0.5
+              }
+            },
+            {
+              "key": "laptop",
+              "layer": 5,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.050700000000000044,
+                "yAbs": 0,
+                "yRatio": 0.5
+              }
+            },
+            {
+              "key": "ranger",
+              "layer": 5,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.039000000000000055,
+                "yAbs": 0,
+                "yRatio": 0.5
+              }
+            },
+            {
+              "key": "komuz",
+              "layer": 5,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.039000000000000055,
+                "yAbs": 0,
+                "yRatio": 0.293
+              }
+            },
+            {
+              "key": "doctor",
+              "layer": 5,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.050700000000000044,
+                "yAbs": 0,
+                "yRatio": 0.5
+              }
+            },
+            {
+              "key": "apples",
+              "layer": 5,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.04680000000000001,
+                "yAbs": 0,
+                "yRatio": 0.5
+              }
+            },
+            {
+              "key": "sheepskin",
+              "layer": 5,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.039000000000000055,
+                "yAbs": 0,
+                "yRatio": 0.49610000000000004
+              }
+            }
+          ]
+        },
+        {
+          "category": "faceDetails",
+          "palette": [
+            "#19191c"
+          ],
+          "items": [
+            {
+              "key": "calm",
+              "layer": 20,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.4765,
+                "yAbs": 0,
+                "yRatio": 0.3945
+              }
+            },
+            {
+              "key": "smile",
+              "layer": 20,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.4726,
+                "yAbs": 0,
+                "yRatio": 0.3945
+              }
+            },
+            {
+              "key": "laugh",
+              "layer": 20,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.4726,
+                "yAbs": 0,
+                "yRatio": 0.40629999999999994
+              }
+            },
+            {
+              "key": "smirk",
+              "layer": 20,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.4531,
+                "yAbs": 0,
+                "yRatio": 0.3867
+              }
+            },
+            {
+              "key": "kind",
+              "layer": 20,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.4375,
+                "yAbs": 0,
+                "yRatio": 0.3555
+              }
+            },
+            {
+              "key": "wise",
+              "layer": 20,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.4297,
+                "yAbs": 0,
+                "yRatio": 0.3633
+              }
+            },
+            {
+              "key": "grin",
+              "layer": 20,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.4765,
+                "yAbs": 0,
+                "yRatio": 0.3984
+              }
+            },
+            {
+              "key": "wink",
+              "layer": 20,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.4726,
+                "yAbs": 0,
+                "yRatio": 0.3984
+              }
+            },
+            {
+              "key": "serene",
+              "layer": 20,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.4297,
+                "yAbs": 0,
+                "yRatio": 0.38280000000000003
+              }
+            },
+            {
+              "key": "joy",
+              "layer": 20,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.4375,
+                "yAbs": 0,
+                "yRatio": 0.38280000000000003
+              }
+            },
+            {
+              "key": "gentle",
+              "layer": 20,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.44530000000000003,
+                "yAbs": 0,
+                "yRatio": 0.3867
+              }
+            },
+            {
+              "key": "bright",
+              "layer": 20,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.43360000000000004,
+                "yAbs": 0,
+                "yRatio": 0.37889999999999996
+              }
+            },
+            {
+              "key": "confident",
+              "layer": 20,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.4414,
+                "yAbs": 0,
+                "yRatio": 0.3867
+              }
+            },
+            {
+              "key": "open",
+              "layer": 20,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.43360000000000004,
+                "yAbs": 0,
+                "yRatio": 0.37889999999999996
+              }
+            },
+            {
+              "key": "glance",
+              "layer": 20,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.4414,
+                "yAbs": 0,
+                "yRatio": 0.3867
+              }
+            }
+          ]
+        },
+        {
+          "category": "glasses",
+          "palette": [
+            "#19191c"
+          ],
+          "items": [
+            {
+              "key": "round",
+              "layer": 40,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.3476,
+                "yAbs": 0,
+                "yRatio": 0.40229999999999994
+              }
+            },
+            {
+              "key": "square",
+              "layer": 40,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.33590000000000003,
+                "yAbs": 0,
+                "yRatio": 0.40629999999999994
+              }
+            },
+            {
+              "key": "shades",
+              "layer": 40,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.3281,
+                "yAbs": 0,
+                "yRatio": 0.40229999999999994
+              }
+            },
+            {
+              "key": "frames",
+              "layer": 40,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.3281,
+                "yAbs": 0,
+                "yRatio": 0.40229999999999994
+              }
+            },
+            {
+              "key": "none",
+              "layer": 0,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0,
+                "yAbs": 0,
+                "yRatio": 0
+              }
+            }
+          ]
+        },
+        {
+          "category": "hair",
+          "palette": [
+            "#19191c",
+            "#49312a",
+            "#2a2024",
+            "#333239"
+          ],
+          "items": [
+            {
+              "key": "crop",
+              "layer": 30,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.3281,
+                "yAbs": 0,
+                "yRatio": 0.2305
+              }
+            },
+            {
+              "key": "sidePart",
+              "layer": 30,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.30860000000000004,
+                "yAbs": 0,
+                "yRatio": 0.1953
+              }
+            },
+            {
+              "key": "bun",
+              "layer": 30,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.20700000000000002,
+                "yAbs": 0,
+                "yRatio": 0.082
+              }
+            },
+            {
+              "key": "curls",
+              "layer": 30,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.2539,
+                "yAbs": 0,
+                "yRatio": 0.14060000000000003
+              }
+            },
+            {
+              "key": "braids",
+              "layer": 30,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.27340000000000003,
+                "yAbs": 0,
+                "yRatio": 0.1992
+              }
+            },
+            {
+              "key": "ponytail",
+              "layer": 30,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.15620000000000003,
+                "yAbs": 0,
+                "yRatio": 0.1992
+              }
+            },
+            {
+              "key": "bob",
+              "layer": 30,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.25780000000000003,
+                "yAbs": 0,
+                "yRatio": 0.2109
+              }
+            },
+            {
+              "key": "fringe",
+              "layer": 30,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.29290000000000005,
+                "yAbs": 0,
+                "yRatio": 0.1914
+              }
+            },
+            {
+              "key": "akKalpak",
+              "layer": 30,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.25780000000000003,
+                "yAbs": 0,
+                "yRatio": 0.031200000000000016
+              }
+            },
+            {
+              "key": "feltKalpak",
+              "layer": 30,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.2461,
+                "yAbs": 0,
+                "yRatio": 0.043
+              }
+            },
+            {
+              "key": "featherTebetey",
+              "layer": 30,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.2656,
+                "yAbs": 0,
+                "yRatio": 0.043
+              }
+            },
+            {
+              "key": "tebetey",
+              "layer": 30,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.2539,
+                "yAbs": 0,
+                "yRatio": 0.0859
+              }
+            },
+            {
+              "key": "bishkekCap",
+              "layer": 30,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.30860000000000004,
+                "yAbs": 0,
+                "yRatio": 0.168
+              }
+            },
+            {
+              "key": "kerchief",
+              "layer": 30,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.15620000000000003,
+                "yAbs": 0,
+                "yRatio": 0.16019999999999998
+              }
+            },
+            {
+              "key": "beanie",
+              "layer": 30,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.2851,
+                "yAbs": 0,
+                "yRatio": 0.16019999999999998
+              }
+            },
+            {
+              "key": "bucketHat",
+              "layer": 30,
+              "position": {
+                "xAbs": 0,
+                "xRatio": 0.2421,
+                "yAbs": 0,
+                "yRatio": 0.17189999999999997
+              }
+            }
+          ]
+        }
+      ],
+      "connectedColors": [
+        [
+          "body",
+          "head"
+        ]
+      ],
+      "predictorMappings": {
+        "hair": {
+          "short": [
+            "crop",
+            "sidePart",
+            "fringe"
+          ],
+          "medium": [
+            "bun",
+            "curls"
+          ],
+          "long": [
+            "braids",
+            "ponytail"
+          ]
+        },
+        "hairColor": {
+          "black": [
+            "#19191c"
+          ],
+          "brown": [
+            "#49312a"
+          ],
+          "gray": [
+            "#777477"
+          ],
+          "blond": [
+            "#b2895d"
+          ]
+        },
+        "skinTone": {
+          "light": [
+            "#ffdfc2",
+            "#f9c395"
+          ],
+          "medium": [
+            "#eeac74",
+            "#d98c58"
+          ],
+          "dark": [
+            "#b86b42",
+            "#8a4b35"
+          ]
+        }
+      }
+    },
+    {
       "name": "kyute",
       "style": {
         "size": 500,
@@ -14581,6 +15310,1364 @@
         "style": {
           "size": 350,
           "borderRadius": "100%",
+          "backgroundColor": "#202020"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:alice.wonder@example.com",
+      "config": {
+        "seed": "alice.wonder@example.com"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "skiJacket",
+          "faceDetails": "calm",
+          "glasses": "square",
+          "hair": "braids"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#eeac74",
+          "body": "#eeac74",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#19191c"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#ffdf8e"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:bob.builder@test.io",
+      "config": {
+        "seed": "bob.builder@test.io"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "jewel",
+          "head": "standard",
+          "body": "book",
+          "faceDetails": "joy",
+          "glasses": "none",
+          "hair": "curls"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#ffdfc2",
+          "body": "#ffdfc2",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#2a2024"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#c6bef6"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:charlie.chaplin@demo.org",
+      "config": {
+        "seed": "charlie.chaplin@demo.org"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "dot",
+          "head": "standard",
+          "body": "chapan",
+          "faceDetails": "serene",
+          "glasses": "square",
+          "hair": "ponytail"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#f9c395",
+          "body": "#f9c395",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#19191c"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#afd9fb"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:diana.prince@avatune.dev",
+      "config": {
+        "seed": "diana.prince@avatune.dev"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "shyrdak",
+          "faceDetails": "open",
+          "glasses": "round",
+          "hair": "bishkekCap"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#d98c58",
+          "body": "#d98c58",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#49312a"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#efbbdb"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:eve.gardner@company.co",
+      "config": {
+        "seed": "eve.gardner@company.co"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "embroideredVest",
+          "faceDetails": "smile",
+          "glasses": "none",
+          "hair": "beanie"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#f9c395",
+          "body": "#f9c395",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#49312a"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#afd9fb"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:frank.ocean@music.fm",
+      "config": {
+        "seed": "frank.ocean@music.fm"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "earbud",
+          "head": "standard",
+          "body": "camera",
+          "faceDetails": "grin",
+          "glasses": "none",
+          "hair": "sidePart"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#ffdfc2",
+          "body": "#ffdfc2",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#2a2024"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#c6bef6"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:grace.hopper@tech.edu",
+      "config": {
+        "seed": "grace.hopper@tech.edu"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "hoop",
+          "head": "standard",
+          "body": "laptop",
+          "faceDetails": "bright",
+          "glasses": "none",
+          "hair": "beanie"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#f9c395",
+          "body": "#f9c395",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#333239"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#c6bef6"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:henry.ford@auto.com",
+      "config": {
+        "seed": "henry.ford@auto.com"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "camera",
+          "faceDetails": "wise",
+          "glasses": "frames",
+          "hair": "bun"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#eeac74",
+          "body": "#eeac74",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#19191c"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#ffdf8e"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:John Michael Smith",
+      "config": {
+        "seed": "John Michael Smith"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "kokBoru",
+          "faceDetails": "laugh",
+          "glasses": "shades",
+          "hair": "sidePart"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#ffdfc2",
+          "body": "#ffdfc2",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#2a2024"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#afd9fb"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:Maria Garcia Rodriguez",
+      "config": {
+        "seed": "Maria Garcia Rodriguez"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "laptop",
+          "faceDetails": "wise",
+          "glasses": "none",
+          "hair": "beanie"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#f9c395",
+          "body": "#f9c395",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#19191c"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#c6bef6"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:Wei Chen Zhang",
+      "config": {
+        "seed": "Wei Chen Zhang"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "komuz",
+          "faceDetails": "laugh",
+          "glasses": "frames",
+          "hair": "feltKalpak"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#f9c395",
+          "body": "#f9c395",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#19191c"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#ffbda9"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:Fatima Hassan Ahmed",
+      "config": {
+        "seed": "Fatima Hassan Ahmed"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "book",
+          "faceDetails": "smirk",
+          "glasses": "none",
+          "hair": "bucketHat"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#f9c395",
+          "body": "#f9c395",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#19191c"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#ffdf8e"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:Raj Kumar Patel",
+      "config": {
+        "seed": "Raj Kumar Patel"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "earbud",
+          "head": "standard",
+          "body": "hoodie",
+          "faceDetails": "wink",
+          "glasses": "none",
+          "hair": "braids"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#f9c395",
+          "body": "#f9c395",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#19191c"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#ffdf8e"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:Sofia Andersson Nilsson",
+      "config": {
+        "seed": "Sofia Andersson Nilsson"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "camera",
+          "faceDetails": "laugh",
+          "glasses": "frames",
+          "hair": "sidePart"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#d98c58",
+          "body": "#d98c58",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#49312a"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#afd9fb"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:Yuki Tanaka Sato",
+      "config": {
+        "seed": "Yuki Tanaka Sato"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "skiJacket",
+          "faceDetails": "smirk",
+          "glasses": "square",
+          "hair": "crop"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#eeac74",
+          "body": "#eeac74",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#49312a"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#ffdf8e"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:Isabella Rossi Bianchi",
+      "config": {
+        "seed": "Isabella Rossi Bianchi"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "tumar",
+          "faceDetails": "joy",
+          "glasses": "none",
+          "hair": "bucketHat"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#eeac74",
+          "body": "#eeac74",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#49312a"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#abdcc2"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:550e8400-e29b-41d4-a716-446655440000",
+      "config": {
+        "seed": "550e8400-e29b-41d4-a716-446655440000"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "earbud",
+          "head": "standard",
+          "body": "chyptama",
+          "faceDetails": "gentle",
+          "glasses": "none",
+          "hair": "akKalpak"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#eeac74",
+          "body": "#eeac74",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#19191c"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#abdcc2"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:a3bb189e-8bf9-3888-9912-ace4e6543002",
+      "config": {
+        "seed": "a3bb189e-8bf9-3888-9912-ace4e6543002"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "chapan",
+          "faceDetails": "confident",
+          "glasses": "frames",
+          "hair": "ponytail"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#8a4b35",
+          "body": "#8a4b35",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#333239"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#efbbdb"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:c73bcdcc-2669-4bf6-81d3-e4ae73fb11fd",
+      "config": {
+        "seed": "c73bcdcc-2669-4bf6-81d3-e4ae73fb11fd"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "dot",
+          "head": "standard",
+          "body": "hoodie",
+          "faceDetails": "serene",
+          "glasses": "none",
+          "hair": "braids"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#eeac74",
+          "body": "#eeac74",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#19191c"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#abdcc2"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:f47ac10b-58cc-4372-a567-0e02b2c3d479",
+      "config": {
+        "seed": "f47ac10b-58cc-4372-a567-0e02b2c3d479"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "alaToo",
+          "faceDetails": "bright",
+          "glasses": "none",
+          "hair": "sidePart"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#ffdfc2",
+          "body": "#ffdfc2",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#2a2024"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#abdcc2"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:user_1337_pro",
+      "config": {
+        "seed": "user_1337_pro"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "book",
+          "faceDetails": "smile",
+          "glasses": "square",
+          "hair": "fringe"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#8a4b35",
+          "body": "#8a4b35",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#49312a"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#efbbdb"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:test-account-42",
+      "config": {
+        "seed": "test-account-42"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "shyrdak",
+          "faceDetails": "kind",
+          "glasses": "frames",
+          "hair": "bishkekCap"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#f9c395",
+          "body": "#f9c395",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#19191c"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#ffbda9"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:avatar.creator.99",
+      "config": {
+        "seed": "avatar.creator.99"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "skiJacket",
+          "faceDetails": "kind",
+          "glasses": "none",
+          "hair": "braids"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#ffdfc2",
+          "body": "#ffdfc2",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#19191c"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#afd9fb"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:12345",
+      "config": {
+        "seed": "12345"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "dot",
+          "head": "standard",
+          "body": "chyptama",
+          "faceDetails": "serene",
+          "glasses": "none",
+          "hair": "kerchief"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#eeac74",
+          "body": "#eeac74",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#19191c"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#ffbda9"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "seed:Àéïøü-unicode-test",
+      "config": {
+        "seed": "Àéïøü-unicode-test"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "komuz",
+          "faceDetails": "open",
+          "glasses": "none",
+          "hair": "feltKalpak"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#b86b42",
+          "body": "#b86b42",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#333239"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#ffbda9"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "no-seed",
+      "config": {},
+      "expect": {
+        "identifiers": {
+          "accessories": "hoop",
+          "head": "standard",
+          "body": "ranger",
+          "faceDetails": "glance",
+          "glasses": "none",
+          "hair": "beanie"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#b86b42",
+          "body": "#b86b42",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#2a2024"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#ffdf8e"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "explicit:accessories=jewel",
+      "config": {
+        "seed": "explicit-identifier",
+        "accessories": "jewel"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "jewel",
+          "head": "standard",
+          "body": "skiJacket",
+          "faceDetails": "confident",
+          "glasses": "none",
+          "hair": "bun"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#8a4b35",
+          "body": "#8a4b35",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#333239"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#efbbdb"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "explicit:head=standard",
+      "config": {
+        "seed": "explicit-identifier",
+        "head": "standard"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "jewel",
+          "head": "standard",
+          "body": "skiJacket",
+          "faceDetails": "confident",
+          "glasses": "none",
+          "hair": "bun"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#8a4b35",
+          "body": "#8a4b35",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#333239"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#efbbdb"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "explicit:body=chapan",
+      "config": {
+        "seed": "explicit-identifier",
+        "body": "chapan"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "jewel",
+          "head": "standard",
+          "body": "chapan",
+          "faceDetails": "confident",
+          "glasses": "none",
+          "hair": "bun"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#8a4b35",
+          "body": "#8a4b35",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#333239"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#efbbdb"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "explicit:faceDetails=smile",
+      "config": {
+        "seed": "explicit-identifier",
+        "faceDetails": "smile"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "jewel",
+          "head": "standard",
+          "body": "skiJacket",
+          "faceDetails": "smile",
+          "glasses": "none",
+          "hair": "bun"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#8a4b35",
+          "body": "#8a4b35",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#333239"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#efbbdb"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "explicit:glasses=square",
+      "config": {
+        "seed": "explicit-identifier",
+        "glasses": "square"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "jewel",
+          "head": "standard",
+          "body": "skiJacket",
+          "faceDetails": "confident",
+          "glasses": "square",
+          "hair": "bun"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#8a4b35",
+          "body": "#8a4b35",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#333239"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#efbbdb"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "explicit:hair=sidePart",
+      "config": {
+        "seed": "explicit-identifier",
+        "hair": "sidePart"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "jewel",
+          "head": "standard",
+          "body": "skiJacket",
+          "faceDetails": "confident",
+          "glasses": "none",
+          "hair": "sidePart"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#8a4b35",
+          "body": "#8a4b35",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#333239"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#efbbdb"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "explicit-color:head",
+      "config": {
+        "seed": "explicit-color",
+        "headColor": "#123456"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "apples",
+          "faceDetails": "calm",
+          "glasses": "round",
+          "hair": "bun"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#123456",
+          "body": "#123456",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#49312a"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#efbbdb"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "explicit-color:accessories",
+      "config": {
+        "seed": "explicit-color",
+        "accessoriesColor": "#123456"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "apples",
+          "faceDetails": "calm",
+          "glasses": "round",
+          "hair": "bun"
+        },
+        "colors": {
+          "accessories": "#123456",
+          "head": "#eeac74",
+          "body": "#eeac74",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#49312a"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#efbbdb"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "explicit-color:body",
+      "config": {
+        "seed": "explicit-color",
+        "bodyColor": "#123456"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "apples",
+          "faceDetails": "calm",
+          "glasses": "round",
+          "hair": "bun"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#eeac74",
+          "body": "#123456",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#49312a"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#efbbdb"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "style-overrides",
+      "config": {
+        "seed": "style",
+        "backgroundColor": "#abcdef",
+        "borderRadius": "25%"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "skiJacket",
+          "faceDetails": "confident",
+          "glasses": "none",
+          "hair": "crop"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#eeac74",
+          "body": "#eeac74",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#19191c"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "25%",
+          "backgroundColor": "#abcdef"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "numeric-radius",
+      "config": {
+        "seed": "style",
+        "borderRadius": 24
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "skiJacket",
+          "faceDetails": "confident",
+          "glasses": "none",
+          "hair": "crop"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#eeac74",
+          "body": "#eeac74",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#19191c"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": 24,
+          "backgroundColor": "#abdcc2"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "numeric-seed:1",
+      "config": {
+        "seed": 1
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "sheepskin",
+          "faceDetails": "laugh",
+          "glasses": "none",
+          "hair": "curls"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#eeac74",
+          "body": "#eeac74",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#49312a"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#abdcc2"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "numeric-seed:42",
+      "config": {
+        "seed": 42
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "hoop",
+          "head": "standard",
+          "body": "scarf",
+          "faceDetails": "open",
+          "glasses": "none",
+          "hair": "fringe"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#f9c395",
+          "body": "#f9c395",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#19191c"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#afd9fb"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "predictions:0",
+      "config": {
+        "seed": "ignored"
+      },
+      "predictions": {
+        "hairLength": "short",
+        "hairColor": "black",
+        "skinTone": "light"
+      },
+      "predictionsSeed": "{\"hairLength\":\"short\",\"hairColor\":\"black\",\"skinTone\":\"light\"}",
+      "expect": {
+        "identifiers": {
+          "accessories": "earbud",
+          "head": "standard",
+          "body": "book",
+          "faceDetails": "wink",
+          "glasses": "none",
+          "hair": "fringe"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#f9c395",
+          "body": "#f9c395",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#19191c"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#abdcc2"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "predictions:1",
+      "config": {
+        "seed": "ignored"
+      },
+      "predictions": {
+        "hairLength": "long",
+        "hairColor": "blond",
+        "skinTone": "dark"
+      },
+      "predictionsSeed": "{\"hairLength\":\"long\",\"hairColor\":\"blond\",\"skinTone\":\"dark\"}",
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "embroideredVest",
+          "faceDetails": "laugh",
+          "glasses": "shades",
+          "hair": "braids"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#8a4b35",
+          "body": "#8a4b35",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#b2895d"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#ffbda9"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "predictions:2",
+      "config": {
+        "seed": "ignored"
+      },
+      "predictions": {
+        "hairLength": "medium",
+        "hairColor": "brown",
+        "skinTone": "medium",
+        "faceHair": "facial_hair"
+      },
+      "predictionsSeed": "{\"hairLength\":\"medium\",\"hairColor\":\"brown\",\"skinTone\":\"medium\",\"faceHair\":\"facial_hair\"}",
+      "expect": {
+        "identifiers": {
+          "accessories": "dot",
+          "head": "standard",
+          "body": "apples",
+          "faceDetails": "serene",
+          "glasses": "round",
+          "hair": "curls"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#eeac74",
+          "body": "#eeac74",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#49312a"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#c6bef6"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "predictions:3",
+      "config": {
+        "seed": "ignored"
+      },
+      "predictions": {
+        "hairColor": "gray",
+        "skinTone": "medium",
+        "faceHair": "none"
+      },
+      "predictionsSeed": "{\"hairColor\":\"gray\",\"skinTone\":\"medium\",\"faceHair\":\"none\"}",
+      "expect": {
+        "identifiers": {
+          "accessories": "none",
+          "head": "standard",
+          "body": "doctor",
+          "faceDetails": "confident",
+          "glasses": "none",
+          "hair": "feltKalpak"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#d98c58",
+          "body": "#d98c58",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#777477"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
+          "backgroundColor": "#efbbdb"
+        }
+      }
+    },
+    {
+      "theme": "kykenchiki",
+      "label": "combined",
+      "config": {
+        "seed": "combined",
+        "hair": "sidePart",
+        "headColor": "#f0c8a0",
+        "backgroundColor": "#202020"
+      },
+      "expect": {
+        "identifiers": {
+          "accessories": "dot",
+          "head": "standard",
+          "body": "embroideredVest",
+          "faceDetails": "confident",
+          "glasses": "round",
+          "hair": "sidePart"
+        },
+        "colors": {
+          "accessories": "#19191c",
+          "head": "#f0c8a0",
+          "body": "#f0c8a0",
+          "faceDetails": "#19191c",
+          "glasses": "#19191c",
+          "hair": "#2a2024"
+        },
+        "style": {
+          "size": 512,
+          "borderRadius": "50%",
           "backgroundColor": "#202020"
         }
       }

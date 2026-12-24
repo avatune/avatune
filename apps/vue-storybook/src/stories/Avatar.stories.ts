@@ -2,6 +2,7 @@ import ashleyseoTheme from '@avatune/ashley-seo-theme/vue'
 import ashleyyTheme from '@avatune/ashleyy-theme/vue'
 import cyberpunkTheme from '@avatune/cyberpunk-theme/vue'
 import fatinverseTheme from '@avatune/fatin-verse-theme/vue'
+import kykenchikiTheme from '@avatune/kykenchiki-theme/vue'
 import kyuteTheme from '@avatune/kyute-theme/vue'
 import micahTheme from '@avatune/micah-theme/vue'
 import miniavsTheme from '@avatune/miniavs-theme/vue'
@@ -32,6 +33,7 @@ type AshleySeoArgs = Omit<AvatarProps<typeof ashleyseoTheme>, 'theme'>
 type AshleyyArgs = Omit<AvatarProps<typeof ashleyyTheme>, 'theme'>
 type CyberpunkArgs = Omit<AvatarProps<typeof cyberpunkTheme>, 'theme'>
 type FatinVerseArgs = Omit<AvatarProps<typeof fatinverseTheme>, 'theme'>
+type KykenchikiArgs = Omit<AvatarProps<typeof kykenchikiTheme>, 'theme'>
 type KyuteArgs = Omit<AvatarProps<typeof kyuteTheme>, 'theme'>
 type MicahArgs = Omit<AvatarProps<typeof micahTheme>, 'theme'>
 type MiniavsArgs = Omit<AvatarProps<typeof miniavsTheme>, 'theme'>
@@ -125,6 +127,20 @@ export const FatinVerse: StoryObj<FatinVerseArgs> = {
   render: (args: FatinVerseArgs) => ({
     components: { Avatar },
     setup: () => ({ args, theme: fatinverseTheme, toBorderRadius }),
+    template:
+      '<Avatar :theme="theme" v-bind="args" :border-radius="toBorderRadius(args.borderRadius)" />',
+  }),
+  args: {
+    size: 300,
+    borderRadius: 50,
+  },
+}
+
+export const Kykenchiki: StoryObj<KykenchikiArgs> = {
+  argTypes: getArgTypes(kykenchikiTheme),
+  render: (args: KykenchikiArgs) => ({
+    components: { Avatar },
+    setup: () => ({ args, theme: kykenchikiTheme, toBorderRadius }),
     template:
       '<Avatar :theme="theme" v-bind="args" :border-radius="toBorderRadius(args.borderRadius)" />',
   }),
@@ -307,6 +323,7 @@ const themes = {
   Ashleyy: ashleyyTheme,
   Cyberpunk: cyberpunkTheme,
   'Fatin Verse': fatinverseTheme,
+  Kykenchiki: kykenchikiTheme,
   Kyute: kyuteTheme,
   Micah: micahTheme,
   Miniavs: miniavsTheme,

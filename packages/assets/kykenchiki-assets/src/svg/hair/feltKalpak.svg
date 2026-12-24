@@ -1,0 +1,24 @@
+<svg width="242" height="218" viewBox="0 0 121 109" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(17 43)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M9 32L85 31L84 42L65 36Q45 49 24 53L24 61L12 59Z" fill="currentColor" stroke="#19191c" stroke-width="2.8"/>
+<g>
+<path d="M1 33Q3 12 11 0L21 -21Q32 -34 51 -36Q74 -29 79 -19Q87 -2 95 31L22 47Z" fill="#e9dfc8" stroke="#19191c" stroke-width="4"/>
+<path d="M4 30L27 -13L44 -29Q27 -5 22 29ZM66 -27L78 16L90 26L80 -10Z" fill="#ddc69d"/>
+<path d="M49 -34Q25 -18 18 37M53 -34Q62 -26 68 26M67 -27L74 -14L87 24" fill="none" stroke="#5b3930" stroke-width="2.6"/>
+<g transform="translate(44 3) rotate(-4) scale(0.65 0.9)">
+<path d="M0 19C-1 14 -2 9 -6 6C-13 1 -21 2 -21 -5C-21 -10 -15 -13 -11 -10C-8 -8 -9 -4 -12 -4Q-10 -6 -13 -7C-17 -8 -18 -2 -12 -2C-5 -2 -3 -10 -9 -14C-18 -20 -30 -13 -28 -3C-27 6 -18 6 -14 9C-20 7 -25 12 -22 17C-22 13 -18 12 -14 14Q-4 20 0 19Z" fill="#5b3930"/>
+<g transform="translate(0 0) scale(-1 1)">
+<path d="M0 19C-1 14 -2 9 -6 6C-13 1 -21 2 -21 -5C-21 -10 -15 -13 -11 -10C-8 -8 -9 -4 -12 -4Q-10 -6 -13 -7C-17 -8 -18 -2 -12 -2C-5 -2 -3 -10 -9 -14C-18 -20 -30 -13 -28 -3C-27 6 -18 6 -14 9C-20 7 -25 12 -22 17C-22 13 -18 12 -14 14Q-4 20 0 19Z" fill="#5b3930"/>
+</g>
+<path d="M0 -21L6 -13L0 3L-6 -13Z" fill="#5b3930"/>
+</g>
+<g transform="translate(79 5) rotate(-11) scale(0.62 0.94)">
+<path d="M0 -14C-1 -8 -6 -9 -6 -4C-6 -1 -2 0 0 -2C-2 -2 -3 -4 -2 -5C0 -7 3 -5 2 -2C1 1 -6 1 -6 6C-6 9 -3 10 -1 9Q-3 8 -3 7Q-3 5 0 6C2 7 1 10 0 14C1 10 6 8 6 4C6 1 2 0 0 2Q4 3 2 5Q-2 7 -2 3C-2 -1 6 -1 6 -6C6 -9 3 -11 1 -9Q4 -8 3 -6C1 -5 -1 -6 0 -14Z" fill="#5b3930"/>
+</g>
+<path d="M-3 57Q-12 43 -11 31Q27 17 61 19L69 33L75 17Q90 17 98 20L95 38C55 36 25 45 -3 57Z" fill="#5b3930" stroke="#19191c" stroke-width="4"/>
+<path d="M-7 34Q20 25 59 23L65 33M76 32L80 21L94 23M-3 52Q17 42 45 40" fill="none" stroke="#ddc69d" stroke-width="1.6"/>
+<path d="M51 -35Q39 -41 22 -31" fill="none" stroke="#19191c" stroke-width="3.6"/>
+<path d="M27 -34Q12 -35 5 -22L15 -25L12 -21L20 -23L26 -31Z" fill="#19191c"/>
+</g>
+</g>
+</svg>

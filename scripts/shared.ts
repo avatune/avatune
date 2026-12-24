@@ -41,6 +41,8 @@ export interface ThemeInfo {
   hasLicense: boolean
   creditsContent?: string
   licenseContent?: string
+  /** Optional theme-specific examples in place of the generic usage section. */
+  usageContent?: string
   exampleItems?: {
     hair?: string
     body?: string
@@ -301,6 +303,7 @@ export function discoverThemes(
       hasCredits,
       hasLicense,
       creditsContent,
+      usageContent: readFileIfExists(join(themeDir, 'USAGE.md')),
       exampleItems,
     }
   })

@@ -1,0 +1,18 @@
+<svg width="174" height="126" viewBox="0 0 87 63" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(-4 -5)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 62C2 42 14 16 33 12Q57 4 77 21Q85 26 85 45L79 35Q59 33 40 35L35 33L34 40L27 49L26 61Q19 55 12 62Z" fill="currentColor" stroke="#19191c" stroke-width="2.6"/>
+<path d="M13 57Q12 46 16 41L36 35L27 48L25 61Q20 56 13 57Z" fill="#428a560a"/>
+<circle cx="26" cy="50" r="0.8" fill="currentColor"/>
+<circle cx="31" cy="45" r="0.8" fill="currentColor"/>
+<circle cx="33" cy="41" r="0.8" fill="currentColor"/>
+<circle cx="19" cy="47" r="0.8" fill="currentColor"/>
+<circle cx="22" cy="43" r="0.8" fill="currentColor"/>
+<circle cx="26" cy="43" r="0.8" fill="currentColor"/>
+<circle cx="24" cy="47" r="0.8" fill="currentColor"/>
+<circle cx="21" cy="54" r="0.8" fill="currentColor"/>
+<circle cx="24" cy="56" r="0.8" fill="currentColor"/>
+<circle cx="18" cy="51" r="0.8" fill="currentColor"/>
+<circle cx="29" cy="40" r="0.8" fill="currentColor"/>
+<path d="M23 19l-2 -2M29 16l-1 -2M34 15l-1 -3M43 14l-1 -4M46 12l1 -2M55 13l1 -3M62 15l2 -3M76 24l1 -2" fill="none" stroke="#19191c" stroke-width="2.6"/>
+</g>
+</svg>

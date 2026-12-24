@@ -27,6 +27,12 @@
       "size": 400
     },
     {
+      "theme": "kykenchiki",
+      "seed": "bob.builder@test.io",
+      "file": "kykenchiki-seed-2.png",
+      "size": 400
+    },
+    {
       "theme": "kyute",
       "seed": "bob.builder@test.io",
       "file": "kyute-seed-2.png",
